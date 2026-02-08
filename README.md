@@ -14,4 +14,4 @@ npm start      # run compiled output
 
 CI status:
 
-[![CI](https://github.com/YOUR_ACTUAL_USERNAME/setup_tools_createNewWorkspace/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_ACTUAL_USERNAME/setup_tools_createNewWorkspace/actions)
+[![CI](https://github.com/kwasuc/setup_tools_createNewWorkspace/actions/workflows/ci.yml/badge.svg)](https://github.com/kwasuc/setup_tools_createNewWorkspace/actions)
